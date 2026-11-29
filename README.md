@@ -1,6 +1,5 @@
 # Robot Navigation Detection & Distance Estimation
 ## Navadu Venkata Sai Sri Kavya | Ph:9494491144 | Email:navadu.srikavya@gmail.com            
-> **Detect navigation obstacles · Estimate distance · Run efficiently on edge devices**
 
 A complete, modular camera-perception system for robotics navigation. It detects **cones, barriers and stop signs**, estimates their distance from the camera using monocular geometry, and ships with edge-device optimization utilities (quantization, pruning, ONNX export).
 
@@ -187,8 +186,6 @@ python -m robot_nav_detection.data.bdd100k \
 ```
 
 This writes `data/bdd_yolo/data.yaml`, `images/train`, `images/val`, and `labels/{train,val}`. Unsupported BDD100K categories are silently skipped.
-
-> **Note:** Standard BDD100K detection labels use broad traffic categories and may not label isolated cones separately. Supplement with COCO, KITTI or custom annotations for rare classes.
 
 ### Step 2 – Fine-tune YOLO
 
