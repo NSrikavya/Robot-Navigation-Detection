@@ -445,6 +445,3 @@ pytest tests/test_distance.py -v
 | Cosine LR + gradient clipping | Stable training for the small TinyNavNet on few data |
 | Hybrid distance method | Combines geometric signals; degrades gracefully when one estimator fails |
 
----
-
-> **Safety note:** Monocular distance estimation from average object dimensions is approximate. For safety-critical navigation applications, validate estimates against measured distances and use calibrated stereo or depth cameras. Distance accuracy is bounded by bounding-box quality, object size variation, detector calibration, and camera mounting precision.
