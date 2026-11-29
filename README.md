@@ -1,5 +1,5 @@
 # Robot Navigation Detection & Distance Estimation
-## Navadu Venkata Sai Sri Kavya         Ph:9494491144            Email:navadu.srikavya@gmail.com            
+## Navadu Venkata Sai Sri Kavya | Ph:9494491144 | Email:navadu.srikavya@gmail.com            
 > **Detect navigation obstacles · Estimate distance · Run efficiently on edge devices**
 
 A complete, modular camera-perception system for robotics navigation. It detects **cones, barriers and stop signs**, estimates their distance from the camera using monocular geometry, and ships with edge-device optimization utilities (quantization, pruning, ONNX export).
