@@ -1,0 +1,55 @@
+# Byte-compiled / optimised / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / packaging
+.eggs/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data – never commit raw datasets or generated derivatives
+/data/
+/datasets/
+
+# Model weights and training artefacts
+/runs/
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Output images and reports
+outputs/
+!outputs/.gitkeep
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Type checking
+.mypy_cache/
+
+# Linting
+.ruff_cache/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
